@@ -23,14 +23,14 @@
     "react": "catalog:",
     "react-dom": "catalog:",
     "sonner": "^2.0.8",
-    "tailwind-merge": "^3.7.0",
+    "tailwind-merge": "^3.7.1",
     "tw-animate-css": "catalog:",
     "zod": "catalog:"
   },
   "devDependencies": {
     "@tailwindcss/postcss": "catalog:",
     "@tailwindcss/typography": "^0.5.20",
-    "@turbo/gen": "^2.11.11",
+    "@turbo/gen": "^2.11.13",
     "@types/node": "catalog:",
     "@types/react": "catalog:",
     "@types/react-dom": "catalog:",
