@@ -37,7 +37,7 @@ jobs:
       - name: Setup Node.js
         uses: actions/setup-node@v7
         with:
-          node-version: 24.22.3
+          node-version: 24.23.0
           cache: "pnpm"
 
       - name: Install dependencies
@@ -67,7 +67,7 @@ jobs:
         # Forks cannot read the secret, so skip rather than fail their PRs.
         # `secrets` is not a valid context in `if`, hence the job-level flag.
         if: ${{ env.HAS_SONAR_TOKEN == 'true' }}
-        uses: SonarSource/sonarqube-scan-action@59202af334b4ba7b5db01b701b8e79f8b3bef0f4 # v8.5
+        uses: SonarSource/sonarqube-scan-action@70bad232163b09d998ea0707ee80c0ec80798c16 # v8.5.1
         env:
           SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}
 
