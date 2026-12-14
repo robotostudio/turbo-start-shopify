@@ -23,7 +23,7 @@
     "@sanity/mutate": "^0.18.4",
     "@sanity/visual-editing": "^6.1.1",
     "@shopify/storefront-api-client": "^2.0.1",
-    "@tanstack/react-query": "^5.108.4",
+    "@tanstack/react-query": "^5.108.6",
     "@workspace/env": "workspace:*",
     "@workspace/logger": "workspace:*",
     "@workspace/sanity": "workspace:*",
@@ -52,7 +52,7 @@
     "@types/react-dom": "catalog:",
     "@types/sanitize-html": "^2.16.2",
     "@workspace/typescript-config": "workspace:*",
-    "baseline-browser-mapping": "^2.11.41",
+    "baseline-browser-mapping": "^2.11.42",
     "@vitest/coverage-v8": "catalog:",
     "jsdom": "catalog:",
     "vitest": "catalog:"
