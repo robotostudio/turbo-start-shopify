@@ -1,6 +1,7 @@
 import { useMemo } from "react";
 import type { SanityDocument } from "sanity";
-import { getPublishedId, useFormValue, useValidationStatus } from "sanity";
+import { getPublishedId, useFormValue } from "sanity";
+import { useValidationStatus } from "sanity/_dangerously_use_private_internals_that_do_not_follow_semver/lazy";
 
 import {
   getDocumentTypeConfig,

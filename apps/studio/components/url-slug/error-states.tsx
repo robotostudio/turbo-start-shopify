@@ -83,10 +83,10 @@ export const ErrorStates = memo(function ErrorStatesComponent({
   }
 
   return (
-    <Stack aria-label="Validation messages" role="region" space={4}>
+    <Stack aria-label="Validation messages" role="region" gap={4}>
       {/* Critical errors */}
       {errorItems.length > 0 && (
-        <Stack aria-label="Errors" role="group" space={2}>
+        <Stack aria-label="Errors" role="group" gap={2}>
           {errorItems.map((error, index) => (
             <ErrorStateItem
               id={generateErrorId(error, index)}
@@ -100,7 +100,7 @@ export const ErrorStates = memo(function ErrorStatesComponent({
 
       {/* Warnings */}
       {warningItems.length > 0 && (
-        <Stack aria-label="Warnings" role="group" space={2}>
+        <Stack aria-label="Warnings" role="group" gap={2}>
           {warningItems.map((warning, index) => (
             <ErrorStateItem
               id={generateErrorId(warning, index)}

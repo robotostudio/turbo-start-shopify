@@ -74,7 +74,7 @@ function FieldHeader({ title, description }: FieldHeaderProps) {
   }
 
   return (
-    <Stack space={2}>
+    <Stack gap={2}>
       {title && (
         <Text size={1} weight="semibold">
           {title}
@@ -127,7 +127,7 @@ function SlugGenerateButton({ onGenerate, disabled }: GenerateButtonProps) {
 
 function UrlPreviewSection({ url, onCopy }: UrlPreviewProps) {
   return (
-    <Stack space={2}>
+    <Stack gap={2}>
       <Text size={1} weight="medium">
         Preview
       </Text>
@@ -264,11 +264,11 @@ export function PathnameFieldComponent(props: ObjectFieldProps<SlugValue>) {
   }, [fullUrl]);
 
   return (
-    <Stack space={4}>
+    <Stack gap={4}>
       <FieldHeader description={description} title={title} />
 
-      <Stack space={4}>
-        <Stack space={2}>
+      <Stack gap={4}>
+        <Stack gap={2}>
           <Flex align="center" justify="space-between">
             <Text size={1} weight="medium">
               URL Path
