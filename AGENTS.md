@@ -75,11 +75,9 @@ Typegen and lint still pass. `check-types` fails — and it fails in the pages t
 
 Note the doc comment in `query.ts` describes this as falling back to `any`. It does not, in current code: `sanityFetch`'s `StegaCleaned` wrapper in `packages/sanity/src/live.ts` collapses it to `{}`, which is why the failure is loud rather than silent.
 
-**7. The Studio is frozen on the `@sanity/ui` v3 line**
+**7. The icon picker is patched and pinned**
 
-`sanity`, `@sanity/vision` and the seven plugins in `apps/studio/package.json` are pinned to exact versions, never ranges — a caret would put a second `@sanity/ui` in the tree. `pnpm-workspace.yaml` carries `overrides` holding the line, and pnpm drops that file's comments when it rewrites on `pnpm update`. `.github/renovate.json` disables updates for the frozen packages.
-
-Adding a Sanity *plugin*, or `sanity` itself, means an exact pin plus a `renovate.json` entry. This is not a blanket rule for the org: `@sanity/ui`, `@sanity/icons`, `@sanity/asset-utils`, `@sanity/functions` and `@sanity/uuid` stay on carets, and `.github/renovate.json` caps the first two at `<4` rather than pinning them so fixes inside v3 still land. Pinning those would stop updates the repo wants. After any install, `pnpm --filter studio why @sanity/ui` must show 3.x only. CLAUDE.md carries the full why.
+The Studio runs Sanity 7 on `@sanity/ui` v4, and `sanity`, `@sanity/vision` and the plugins sit on carets. `sanity-plugin-lucide-icon-picker` stays pinned to 1.0.3, its last release, because `patches/sanity-plugin-lucide-icon-picker@1.0.3.patch` rewrites its `@sanity/ui` imports for v4 and only applies to that version. `.github/renovate.json` disables its updates. The Studio keeps `@sanity/icons` on 3 because the picker imports icons from the package root, which v5 removed. CLAUDE.md carries the full why.
 
 ## Conventions
 

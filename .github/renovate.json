@@ -12,6 +12,13 @@
   ],
   "packageRules": [
     {
+      "description": "Pinned at 1.0.3, its last release: patches/sanity-plugin-lucide-icon-picker@1.0.3.patch moves its @sanity/ui imports to the v4 subpaths and applies to that version only. Drop with the patch when the plugin is replaced.",
+      "matchPackageNames": [
+        "sanity-plugin-lucide-icon-picker"
+      ],
+      "enabled": false
+    },
+    {
       "description": "Held at 7 to match the catalog: next-sanity 13.3.3 imports `unstable__adapter`, which @sanity/client 8 removed. Lift when next-sanity ships a v8-compatible release.",
       "matchPackageNames": [
         "@sanity/client"
