@@ -20,34 +20,37 @@ catalog:
   jsdom: ^29.1.1
   lucide-react: ^1.88.0
   next-themes: ^0.4.6
-  react: ^19.2.8
-  react-dom: ^19.2.8
-  sanity: 6.9.1
+  react: ^19.3.1
+  react-dom: ^19.3.1
+  sanity: ^7.1.0
   tailwindcss: ^4.3.5
   tw-animate-css: ^1.4.0
   typescript: 7.0.2
   vitest: ^4.1.12
   zod: ^4.6.7
 
-# Holds the Studio on the @sanity/ui v3 line — the "Sanity Studio pins" note
-# in CLAUDE.md carries the why (ROB-2754). Keep it there: pnpm rewrites this
-# file on `pnpm update` and drops comments.
 overrides:
   # Dedupes sanity-plugin-lucide-icon-picker (depends on ^0.532.0) onto the
   # catalog copy: two copies means it offers icon names the renderers can't draw.
   lucide-react: ^1.88.0
-  # Transitive: @sanity/orderable-document-list asks for ^2.0.13, and 2.0.14 is
-  # already on @sanity/ui v4.
-  sanity-plugin-utils: 2.0.13
   # Security floors for transitive deps flagged by `pnpm audit`. Drop each once
   # its parent ships the fixed version.
   adm-zip: ^0.6.1
+  cross-spawn@7: ^7.1.2
   dompurify@3: ^3.5.1
   js-yaml@3: ^3.15.3
   markdown-it@14: ^14.3.3
   markdown-it@15: ^15.0.3
   minimatch@10: ^11.0.10
   postcss-selector-parser@6: ^6.1.6
+  semver@5: ^5.7.3
+  semver@6: ^6.3.2
+  semver@7: ^7.8.6
   smol-toml: ^1.9.1
   undici@7: ^7.30.5
   uuid@10: ^11.1.1
+  ws@8: ^8.23.3
+  zod@4: ^4.6.7
+
+patchedDependencies:
+  sanity-plugin-lucide-icon-picker@1.0.3: patches/sanity-plugin-lucide-icon-picker@1.0.3.patch

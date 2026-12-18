@@ -1,14 +1,14 @@
 import type { SanityDocument } from "@sanity/client";
 import { EarthGlobeIcon } from "@sanity/icons";
-import { useToast } from "@sanity/ui";
+import { useToast } from "@sanity/ui/toast";
 import { useCallback } from "react";
 import {
   type DocumentActionComponent,
   definePlugin,
   getPublishedId,
   type SlugValue,
-  useEditState,
 } from "sanity";
+import { useEditState } from "sanity/_dangerously_use_private_internals_that_do_not_follow_semver/lazy";
 import { useRouter } from "sanity/router";
 
 interface PresentationUrlAction {
